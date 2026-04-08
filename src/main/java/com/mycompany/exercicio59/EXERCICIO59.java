@@ -44,12 +44,6 @@ public class EXERCICIO59 {
             System.out.print("Deseja configurar outro frigobar? (s/n): ");
             continua = entrada.nextLine();
 
-            if (continua.equalsIgnoreCase("n")) {
-                System.out.println("Saindo...");
-            } else if (!continua.equalsIgnoreCase("s")) {
-                System.out.println("Opção inválida, encerrando programa.");
-                continua = "n"; // Força a saída
-            }
         }
         entrada.close();
     }
